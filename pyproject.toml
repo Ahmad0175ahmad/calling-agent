@@ -1,0 +1,48 @@
+[project]
+name = "calling-agent"
+version = "0.1.0"
+description = "Bilingual AI Calling Agent (Urdu + English)"
+requires-python = ">=3.13"
+
+# ✅ dependencies belong HERE
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "websockets",
+    "python-dotenv",
+    "pydub",
+    "gtts",
+    "openai",
+    "groq",
+    "google-generativeai",
+    "faster-whisper",
+    "langdetect",
+    "langid",
+    "chromadb",
+    "sentence-transformers",
+    "twilio",
+    "sqlalchemy",
+    "aiosqlite",
+    "redis",
+    "structlog",
+    "pydantic-settings",
+    "audioop-lts>=0.2.2",
+    "python-multipart>=0.0.27",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "httpx",
+    "respx"
+]
+
+# ✅ setuptools config (ONLY packaging here)
+[tool.setuptools]
+packages = ["app"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

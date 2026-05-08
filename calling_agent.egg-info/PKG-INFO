@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: calling-agent
+Version: 0.1.0
+Summary: Bilingual AI Calling Agent (Urdu + English)
+Requires-Python: >=3.13
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: websockets
+Requires-Dist: python-dotenv
+Requires-Dist: pydub
+Requires-Dist: gtts
+Requires-Dist: openai
+Requires-Dist: groq
+Requires-Dist: google-generativeai
+Requires-Dist: faster-whisper
+Requires-Dist: langdetect
+Requires-Dist: langid
+Requires-Dist: chromadb
+Requires-Dist: sentence-transformers
+Requires-Dist: twilio
+Requires-Dist: sqlalchemy
+Requires-Dist: aiosqlite
+Requires-Dist: redis
+Requires-Dist: structlog
+Requires-Dist: pydantic-settings
+Requires-Dist: audioop-lts>=0.2.2
+Requires-Dist: python-multipart>=0.0.27
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: respx; extra == "dev"

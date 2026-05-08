@@ -1,0 +1,39 @@
+TOPIC: Billing
+Q: My bill is incorrect or higher than expected.
+A: Please check your usage summary in the account portal. Common reasons for higher bills include extra data usage, international calls, or a plan change mid-cycle. If you believe there is an error, we will raise a dispute and respond within 3 business days.
+
+TOPIC: Billing
+Q: How do I pay my bill?
+A: You can pay online via the customer portal, through bank transfer, or by visiting any of our service centers. Auto-pay can also be enabled from your account settings.
+
+TOPIC: Billing
+Q: When is my bill due?
+A: Bills are generated on the 1st of every month and are due by the 15th. A late fee of Rs. 50 applies after the due date.
+
+TOPIC: Product Support
+Q: My internet is not working.
+A: Please restart your router by unplugging it for 30 seconds and plugging it back in. If the issue persists, check for outages in your area on our website. If still unresolved, we will send a technician within 24 hours.
+
+TOPIC: Product Support
+Q: My TV service is not showing channels.
+A: Ensure your set-top box is connected properly and reboot it. If the issue continues, there may be a signal issue in your area. We will log a complaint and resolve it within 48 hours.
+
+TOPIC: Product Support
+Q: How do I reset my password?
+A: Visit our website and click Forgot Password on the login page. You will receive an OTP on your registered mobile number to reset your password.
+
+TOPIC: Account
+Q: How do I upgrade my plan?
+A: You can upgrade your plan anytime from the customer portal under My Plan, or call us and we will process it immediately. Upgrades take effect within 2 hours.
+
+TOPIC: Account
+Q: How do I cancel my subscription?
+A: To cancel, please visit our nearest service center with your CNIC. A 30-day notice period applies. Any unused balance will be refunded within 7 working days.
+
+TOPIC: General
+Q: What are your customer support hours?
+A: Our support team is available Monday to Saturday, 9 AM to 9 PM. For emergencies, our automated agent is available 24/7.
+
+TOPIC: General
+Q: Where are your service centers located?
+A: We have service centers in Karachi, Lahore, Islamabad, Rawalpindi, Peshawar, and Quetta. You can find the nearest location on our website under Contact Us.
